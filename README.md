@@ -10,7 +10,7 @@ is handed.
 
 ## The line
 
-> You said "don't make it too long", then asked why it was so short. I have the transcript. You do not want it.
+> You said "surprise me" — so I did, and you asked for the unsurprising version back.
 
 ## Run
 
