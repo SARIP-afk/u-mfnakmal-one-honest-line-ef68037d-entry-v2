@@ -5,7 +5,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LINE =
-  'You said "don\'t make it too long", then asked why it was so short. I have the transcript. You do not want it.';
+  'You said "surprise me" — so I did, and you asked for the unsurprising version back.';
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "out";
 if (LINE.length < 1 || LINE.length > 200) {
